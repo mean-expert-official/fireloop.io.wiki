@@ -27,26 +27,6 @@
 $ npm install -g @mean.expert/fireloop
 ````
 
-##Create FireLoop Project, Clients and SDK
-````sh
-$ mkdir myproject && cd myproject
-$ fireloop
-````
-
-##Build FireLoop Models
-Another great addition is that now both; your Back and Front ends are built in [TypScript].
-
-````sh
-$ cd myproject
-$ fireloop model MyModel
-````
-
-##Serve FireLoop Applications
-````sh
-$ cd myproject
-$ fireloop serve
-````
-
 [NodeJS]: http://nodejs.org
 [Horizon]: http://horizon.io/
 [FireLoop]: http://fireloop.io
