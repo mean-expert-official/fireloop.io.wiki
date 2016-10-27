@@ -1,6 +1,6 @@
 ![FireLoop.io](https://storage.googleapis.com/mean-expert-images/fireloop-logo.png)
 
-The [FireLoop] integration is built in the automatically created SDK, so you just need to generate and install the SDK by using the CLI Tool.
+The [FireLoop] integration is built in the SDK, so you just need to generate and install the SDK by using the CLI Tool.
 
 ````sh
 $ cd myproject
