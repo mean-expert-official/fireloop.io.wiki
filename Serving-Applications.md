@@ -22,5 +22,9 @@ $ fireloop serve
  ◯ server
 ````
 
+It is important to note that both, client and server applications will be running in [TypeScript] using livereload mechanisms.
+
+This means that once your applications are running, it will be restared by any code modification and recompiled to be reloaded.
+
 [FireLoop]: http://fireloop.io
 [create an application]: https://github.com/mean-expert-official/fireloop.io/wiki/Creating-Client-Applications
