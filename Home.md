@@ -18,7 +18,7 @@
 - [NativeScript] Integration
 - [Ionic 2] Integration
 - SDK Builder
-- Real-time modules (PubSub, FireLoop, )
+- Real-time modules (PubSub, FireLoop, IO)
 
 
 ##Installing FireLoop CLI
