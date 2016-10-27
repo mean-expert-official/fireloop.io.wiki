@@ -2,7 +2,7 @@
 
 ##Presenting FireLoop
 
-[FireLoop] is a [NodeJS] Real-Time Platform that allows you to build complex applications by seamlessly integrating the amazing technologies from the MEAN Stack, like IBM's [LoopBack], Google's [Angular 2], Telerik's [NativeScript] and [Ionic 2].
+[FireLoop] is a [NodeJS] Real-Time Platform that allows you to build complex applications by seamlessly integrating the amazing technologies from the MEAN Stack, like IBM's [LoopBack], Google's [Angular 2], Telerik's [NativeScript] and [Ionic 2] Frameworks.
 
 Aside of the wonderful integration described above, [FireLoop] also provides you with exclusive modules that will allow you to automatically build your server APIs, client SDKs, Statistics and More.
 
