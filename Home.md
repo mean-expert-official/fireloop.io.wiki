@@ -2,7 +2,7 @@
 
 ##Presenting FireLoop
 
-[FireLoop] is a [NodeJS] Real-Time Platform that allows you to build complex applications by integrating the amazing technologies from the MEAN Stack, like IBM's [LoopBack], Google's [Angular 2], Telerik's [NativeScript] and [Ionic].
+[FireLoop] is a [NodeJS] Real-Time Platform that allows you to build complex applications by integrating the amazing technologies from the MEAN Stack, like IBM's [LoopBack], Google's [Angular 2], Telerik's [NativeScript] and [Ionic 2].
 
 Aside of the wonderful integration described above, [FireLoop] also provides you with exclusive modules that will allow you to automatically build your server APIs, client SDKs, Statistics and More.
 
@@ -14,7 +14,7 @@ Aside of the wonderful integration described above, [FireLoop] also provides you
 - [LoopBack] Integration
 - [Angular 2] Integration
 - [NativeScript] Integration
-- [Ionic] Integration
+- [Ionic 2] Integration
 - SDK Builder
 - Real-time modules (PubSub, FireLoop, )
 
@@ -51,6 +51,8 @@ $ fireloop serve
 [FireLoop.io]: http://fireloop.io
 [FireBase]: https://firebase.google.com/
 [Google's FireBase]: https://firebase.google.com/
+[NativeScript]: http://nativescript.org
+[Ionic 2]: http://ionic.io
 [Angular 2]: http://angular.io
 [LoopBack]: http://loopback.io
 [IBM's LoopBack Framework]: http://loopback.io
