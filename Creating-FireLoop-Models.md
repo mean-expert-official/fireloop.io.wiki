@@ -9,6 +9,7 @@ This models are similar to [LoopBack] Models, but with a different... This model
 ````sh
 $ cd myproject
 $ fireloop model MyModel
+
 ? Enter the model name: MyModel
 ? Select the data-source to attach MyModel to: db (memory)
 ? Select model's base class PersistedModel
