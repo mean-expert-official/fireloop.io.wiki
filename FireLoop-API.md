@@ -21,7 +21,7 @@ $ fireloop
 ❯ webapp 
 ````
 
-> It is important to note that you should create an application by using the [FireLoop] CLI Tool prior this procedure.
+> It is important to note that you should [create an application] by using the [FireLoop] CLI Tool prior this procedure.
 
 ##Importing RealTime Service
 ````js
@@ -293,3 +293,4 @@ The example above will create a new Room and then will create a MessageReference
 [loopback-sdk-angular]: http://npmjs.org/package/loopback-sdk-angular
 [loopback-component-pubsub]: http://npmjs.org/package/loopback-component-pubsub
 [LoopBack Component Real-Time]: http://github.com/mean-expert-official/loopback-component-realtime
+[create an application]: https://github.com/mean-expert-official/fireloop.io/wiki/Creating-Client-Applications
