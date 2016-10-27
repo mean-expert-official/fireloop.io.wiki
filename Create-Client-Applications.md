@@ -16,7 +16,7 @@ $ fireloop
  ´   `  |° ´ Y ` 
 
 ? What type of Angular 2 Application do you want to create? 1.- Angular 2 Web
-? What's the name of your application? (webapp) myclientapp
+? What's the name of your application? (webapp)
 ````
 
 [FireLoop]: http://fireloop.io
