@@ -1,6 +1,5 @@
 ![FireLoop.io](https://storage.googleapis.com/mean-expert-images/fireloop-logo.png)
 
-##Using FireLoop through SDK
 The [FireLoop] integration is built in the automatically created SDK, so you just need to generate and install the SDK by using the CLI Tool.
 
 ````sh
@@ -24,7 +23,7 @@ $ fireloop
 
 > It is important to note that you should create an application by using the [FireLoop] CLI Tool prior this procedure.
 
-
+##Importing RealTime Service
 ````js
 import { Component } from '@angular/core';
 import { RealTime } from './shared/sdk/services';
