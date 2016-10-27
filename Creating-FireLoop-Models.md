@@ -47,3 +47,5 @@ If you have experience with [LoopBack] you will see it is the same creational fl
 [loopback-sdk-angular]: http://npmjs.org/package/loopback-sdk-angular
 [loopback-component-pubsub]: http://npmjs.org/package/loopback-component-pubsub
 [LoopBack Component Real-Time]: http://github.com/mean-expert-official/loopback-component-realtime
+[TypeScript]: https://www.typescriptlang.org
+[SDK Builder]: https://github.com/mean-expert-official/loopback-sdk-builder
