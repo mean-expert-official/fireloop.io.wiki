@@ -1,6 +1,6 @@
 ![FireLoop.io](https://storage.googleapis.com/mean-expert-images/fireloop-logo.png)
 
-> It is important to note that you should [create an application] by using the [FireLoop] CLI Tool prior this procedure.
+> It is important to note that you should [create an application] and [software development kit] by using the [FireLoop] CLI Tool prior this procedure.
 
 ##Importing RealTime Service
 ````js
@@ -273,3 +273,4 @@ The example above will create a new Room and then will create a MessageReference
 [loopback-component-pubsub]: http://npmjs.org/package/loopback-component-pubsub
 [LoopBack Component Real-Time]: http://github.com/mean-expert-official/loopback-component-realtime
 [create an application]: https://github.com/mean-expert-official/fireloop.io/wiki/Creating-Client-Applications
+[software development kit]: https://github.com/mean-expert-official/fireloop.io/wiki/Creating-Client-SDK
