@@ -1,7 +1,29 @@
 ![FireLoop.io](https://storage.googleapis.com/mean-expert-images/fireloop-logo.png)
 
 ##Using FireLoop through SDK
-The [FireLoop] integration is built in the automatically created SDK, so you just need to generate and install the SDK as using the CLI Tool.
+The [FireLoop] integration is built in the automatically created SDK, so you just need to generate and install the SDK by using the CLI Tool.
+
+````sh
+$ cd myproject
+$ fireloop
+
+     _-----_     ╭──────────────────────────╮
+    |       |    │   Welcome to FireLoop!   │
+    |--(o)--|    │  The MEAN Stack Platform │
+   `---------´   │      by MEAN Expert      │
+    ( _´U`_ )    ╰──────────────────────────╯
+    /___A___\   /
+     |  ~  |     
+   __'.___.'__   
+ ´   `  |° ´ Y ` 
+
+? What do you want to do? Generate Angular2 SDK
+? For which application do you want to build an SDK? (Use arrow keys)
+❯ webapp 
+````
+
+> It is important to note that you should create an application by using the [FireLoop] CLI Tool prior this procedure.
+
 
 ````js
 import { Component } from '@angular/core';
