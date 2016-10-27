@@ -17,7 +17,7 @@
 - [Angular 2] Integration.
 - [NativeScript] Integration.
 - [Ionic 2] Integration.
-- SDK Builder.
+- Automated [SDK Builder].
 - Real-time modules (PubSub, FireLoop, IO).
 
 
