@@ -38,13 +38,13 @@ If you have experience with [LoopBack] you will see it is the same creational fl
 Now that your Models are in  [TypeScript] you will see these are different in structure to the [LoopBack] ones, but it has the exact same functionality.
 
 ````js
-declare var module: { exports: Todo };
+declare var module: { exports: MyModel };
 /**
- * @module Todo
+ * @module MyModel
  * @description
- * TODO: Write a useful Todo Model description
+ * TODO: Write a useful MyModel Model description
  **/
-class Todo {
+class MyModel {
 
   constructor(ParentModel: any) {
     // Register your hooks within the constructor
@@ -76,7 +76,7 @@ class Todo {
   }
 }
 
-module.exports = Todo;
+module.exports = MyModel;
 
 ````
 
