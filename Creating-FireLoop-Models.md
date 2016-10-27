@@ -34,6 +34,52 @@ Generating: ./common/models/my-model.ts
 
 If you have experience with [LoopBack] you will see it is the same creational flow, is just that as described before; The model will be created in [TypeScript] Language.
 
+##Model Structure
+Now that your Models are in  [TypeScript] you will see these are different in structure to the [LoopBack] ones, but it has the exact same functionality.
+
+````js
+declare var module: { exports: Todo };
+/**
+ * @module Todo
+ * @description
+ * TODO: Write a useful Todo Model description
+ **/
+class Todo {
+
+  constructor(ParentModel: any) {
+    // Register your hooks within the constructor
+    // https://docs.strongloop.com/display/public/LB/Operation+hooks
+    ParentModel.observe('before save', Todo.beforeSave);
+    ParentModel.observe('after save', Todo.afterSave);
+    ParentModel.observe('access', Todo.access);
+    ParentModel.observe('loaded', Todo.loaded);
+  }
+
+  static beforeSave(ctx, next): void {
+    console.log('Todo: Before Save');
+    next();
+  }
+
+  static afterSave(ctx, next): void {
+    console.log('Todo: After Save');
+    next();
+  }
+
+  static access(ctx, next): void {
+    console.log('Todo: Access');
+    next();
+  }
+
+  static loaded(ctx, next): void {
+    console.log('Todo: Loaded');
+    next();
+  }
+}
+
+module.exports = Todo;
+
+````
+
 [NodeJS]: http://nodejs.org
 [Horizon]: http://horizon.io/
 [FireLoop]: http://fireloop.io
