@@ -60,3 +60,4 @@ $ fireloop serve
 [loopback-sdk-angular]: http://npmjs.org/package/loopback-sdk-angular
 [loopback-component-pubsub]: http://npmjs.org/package/loopback-component-pubsub
 [LoopBack Component Real-Time]: http://github.com/mean-expert-official/loopback-component-realtime
+[TypeScript]: https://www.typescriptlang.org
