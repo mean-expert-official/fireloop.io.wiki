@@ -2,7 +2,7 @@
 
 > You should [create an application] and [software development kit] by using the [FireLoop] CLI Tool before being able to use the following API.
 
-##FireLoop Documentation Index
+##FireLoop API Documentation Index
 
 - [Importing RealTime Service](#importing-realtime-service)
 - [How to Create Data](#how-to-create-data)
