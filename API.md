@@ -1,6 +1,6 @@
 ![FireLoop.io](https://storage.googleapis.com/mean-expert-images/fireloop-logo.png)
 
-> It is important to note that you should [create an application] and [software development kit] by using the [FireLoop] CLI Tool prior this procedure.
+> You should [create an application] and [software development kit] by using the [FireLoop] CLI Tool before being able to use the following API.
 
 ##Importing RealTime Service
 ````js
