@@ -6,6 +6,19 @@
 
 Aside of the wonderful integration described above, [FireLoop] also provides you with exclusive modules that will allow you to automatically build your server APIs, client SDKs, Statistics and More.
 
+##FireLoop Features
+
+- 1 command line tool for all (Server, Web Clients, Mobile Clients, SDK Builder).
+- Quick Setup
+- Back and Front Ends in [TypeScript]
+- [LoopBack] Integration
+- [Angular 2] Integration
+- [NativeScript] Integration
+- [Ionic] Integration
+- SDK Builder
+- Real-time modules (PubSub, FireLoop, )
+
+
 ##Installing FireLoop CLI
 
 ````sh
