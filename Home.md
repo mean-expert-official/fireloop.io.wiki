@@ -8,6 +8,12 @@
 
 [Public Cheering in the Background]
 
+##Installing FireLoop CLI
+
+````sh
+$ npm install -g @mean.expert/fireloop
+````
+
 ##FireLoop Features
 
 - Nice and easy setup.
@@ -20,12 +26,6 @@
 - Automated [SDK Builder].
 - Real-time modules (PubSub, FireLoop, IO).
 
-
-##Installing FireLoop CLI
-
-````sh
-$ npm install -g @mean.expert/fireloop
-````
 
 [NodeJS]: http://nodejs.org
 [Horizon]: http://horizon.io/
