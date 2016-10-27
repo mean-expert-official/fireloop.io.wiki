@@ -34,3 +34,16 @@ Generating: ./common/models/my-model.ts
 
 If you have experience with [LoopBack] you will see it is the same creational flow, is just that as described before; The model will be created in [TypeScript] Language.
 
+[NodeJS]: http://nodejs.org
+[Horizon]: http://horizon.io/
+[FireLoop]: http://fireloop.io
+[FireLoop.io]: http://fireloop.io
+[FireBase]: https://firebase.google.com/
+[Google's FireBase]: https://firebase.google.com/
+[Angular 2]: http://angular.io
+[LoopBack]: http://loopback.io
+[IBM's StrongLoop LoopBack]: http://loopback.io
+[LoopBack SDK Builder]: http://github.com/mean-expert-official/loopback-sdk-builder
+[loopback-sdk-angular]: http://npmjs.org/package/loopback-sdk-angular
+[loopback-component-pubsub]: http://npmjs.org/package/loopback-component-pubsub
+[LoopBack Component Real-Time]: http://github.com/mean-expert-official/loopback-component-realtime
