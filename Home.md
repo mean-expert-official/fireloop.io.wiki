@@ -10,15 +10,15 @@
 
 ##FireLoop Features
 
+- Nice and easy setup.
 - 1 command line tool for all (Server, Web Clients, Mobile Clients, SDK Builder).
-- Quick Setup
-- Back and Front Ends in [TypeScript]
-- [LoopBack] Integration
-- [Angular 2] Integration
-- [NativeScript] Integration
-- [Ionic 2] Integration
-- SDK Builder
-- Real-time modules (PubSub, FireLoop, IO)
+- Back and Front Ends in [TypeScript].
+- [LoopBack] Integration.
+- [Angular 2] Integration.
+- [NativeScript] Integration.
+- [Ionic 2] Integration.
+- SDK Builder.
+- Real-time modules (PubSub, FireLoop, IO).
 
 
 ##Installing FireLoop CLI
