@@ -19,7 +19,7 @@ $ fireloop
 ? What's the name of your application? (webapp)
 ````
 
-After your application is created, it will automatically have installed your [software development kit], but any time you [create a new model]; You will need to re-build your [following this instructions].
+After your application is created, it will automatically have installed your [software development kit], but any time you [create a new model]; You will need to re-build your SDK [following this instructions].
 
 
 [FireLoop]: http://fireloop.io
