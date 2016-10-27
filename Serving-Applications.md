@@ -24,7 +24,7 @@ $ fireloop serve
 
 It is important to note that both, client and server applications will be running in [TypeScript] and loaded with livereload mechanisms according the environment.
 
-This means that once your applications are running, these will be restared by any code modification and recompiled to be reloaded.
+This means that once your applications are running, these will be restared by any code modification and recompiled to be live reloaded.
 
 [TypeScript]: http://typescriptlang.org
 [FireLoop]: http://fireloop.io
