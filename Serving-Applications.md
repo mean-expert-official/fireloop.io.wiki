@@ -22,7 +22,7 @@ $ fireloop serve
  ◯ server
 ````
 
-It is important to note that both, client and server applications will be running in [TypeScript] using livereload mechanisms.
+It is important to note that both, client and server applications will be running in [TypeScript] and running with livereload mechanisms according the environment.
 
 This means that once your applications are running, it will be restared by any code modification and recompiled to be reloaded.
 
