@@ -2,6 +2,20 @@
 
 > You should [create an application] and [software development kit] by using the [FireLoop] CLI Tool before being able to use the following API.
 
+##FireLoop Documentation Index
+
+- [Importing RealTime Service](#importing-realtime-service)
+- [How to Create Data](#how-to-create-data)
+- [How to Remove Data](#how-to-remove-data)
+- [Available Events](#available-events)
+- [Read Data Using 'changes' Event](#read-data-using-changes-event)
+- [Read Data Using 'value' Event](#read-data-using-value-event)
+- [Listen 'child_added' Event](#listen-child_added-event)
+- [Listen 'child_changed' Event](#listen-child_changed-event)
+- [Listen 'child_removed' Event](#listen-child_removed-event)
+- [Querying Data](#querying-data)
+- [Working With Child References](working-with-child-references)
+
 ##Importing RealTime Service
 ````js
 import { Component } from '@angular/core';
