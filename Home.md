@@ -11,7 +11,7 @@
 ##Installing FireLoop CLI
 
 ````sh
-$ npm install -g @mean.expert/fireloop
+$ npm install -g @mean-expert/fireloop
 ````
 
 ##FireLoop Features
