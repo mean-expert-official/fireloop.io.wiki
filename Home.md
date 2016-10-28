@@ -32,11 +32,6 @@ $ mkdir myproject && cd myproject
 $ fireloop
 ````
 
-##Documentation
-
-You can read the complete documentation within the following [Documentation Link](https://github.com/mean-expert-official/fireloop.io/wiki)
-
-
 [NodeJS]: http://nodejs.org
 [Horizon]: http://horizon.io/
 [FireLoop]: http://fireloop.io
