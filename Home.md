@@ -8,12 +8,6 @@
 
 [Public Cheering in the Background]
 
-##Installing FireLoop CLI
-
-````sh
-$ npm install -g @mean-expert/fireloop
-````
-
 ##FireLoop Features
 
 - Nice and easy setup.
@@ -23,8 +17,24 @@ $ npm install -g @mean-expert/fireloop
 - [Angular 2] Integration.
 - [NativeScript] Integration.
 - [Ionic 2] Integration.
-- Automated [SDK Builder].
-- Real-time modules (PubSub, FireLoop, IO).
+- [SDK Builder] Integration.
+- [Real-Time] Integraiton.
+
+##Installing FireLoop CLI
+
+````sh
+$ npm install -g @mean-expert/fireloop
+````
+
+##Create FireLoop Project, Clients and SDK
+````sh
+$ mkdir myproject && cd myproject
+$ fireloop
+````
+
+##Documentation
+
+You can read the complete documentation within the following [Documentation Link](https://github.com/mean-expert-official/fireloop.io/wiki)
 
 
 [NodeJS]: http://nodejs.org
@@ -44,3 +54,4 @@ $ npm install -g @mean-expert/fireloop
 [LoopBack Component Real-Time]: http://github.com/mean-expert-official/loopback-component-realtime
 [TypeScript]: https://www.typescriptlang.org
 [SDK Builder]: https://github.com/mean-expert-official/loopback-sdk-builder
+[Real-Time]: https://github.com/mean-expert-official/loopback-component-realtime
