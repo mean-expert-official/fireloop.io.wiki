@@ -20,17 +20,6 @@
 - [SDK Builder] Integration.
 - [Real-Time] Integraiton.
 
-##Installing FireLoop CLI
-
-````sh
-$ npm install -g @mean-expert/fireloop
-````
-
-##Create FireLoop Project, Clients and SDK
-````sh
-$ mkdir myproject && cd myproject
-$ fireloop
-````
 
 [NodeJS]: http://nodejs.org
 [Horizon]: http://horizon.io/
