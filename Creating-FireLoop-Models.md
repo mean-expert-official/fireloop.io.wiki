@@ -2,7 +2,7 @@
 
 When you start building a system, the fist thing you need to do right after your setup, is to start creating your API Models.
 
-This models are similar to [LoopBack] Models, but with a different... This models will be created and executed using [TypeScript] instead of JavaScript.
+This models are similar to [LoopBack] Models, but with a difference... This models will be created and executed using [TypeScript] instead of JavaScript.
 
 ##Creating FireLoop Models
 
