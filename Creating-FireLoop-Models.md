@@ -46,13 +46,13 @@ declare var module: { exports: MyModel };
  **/
 class MyModel {
 
-  constructor(ModelClass: any) {
+  constructor(Model: any) {
     // Register your hooks within the constructor
     // https://docs.strongloop.com/display/public/LB/Operation+hooks
-    ModelClass.observe('before save', MyModel.beforeSave);
-    ModelClass.observe('after save', MyModel.afterSave);
-    ModelClass.observe('access', MyModel.access);
-    ModelClass.observe('loaded', MyModel.loaded);
+    Model.observe('before save', MyModel.beforeSave);
+    Model.observe('after save', MyModel.afterSave);
+    Model.observe('access', MyModel.access);
+    Model.observe('loaded', MyModel.loaded);
   }
 
   static beforeSave(ctx, next): void {
