@@ -14,7 +14,7 @@
 - [Listen 'child_changed' Event](#listen-child_changed-event)
 - [Listen 'child_removed' Event](#listen-child_removed-event)
 - [Querying Data](#querying-data)
-- [Working With Child References](working-with-child-references)
+- [Working With Child References](#working-with-child-references)
 
 ##Importing RealTime Service
 ````js
