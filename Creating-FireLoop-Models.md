@@ -38,45 +38,49 @@ If you have experience with [LoopBack] you will see it is the same creational fl
 Now that your Models are in  [TypeScript] you will see these are different in structure to the [LoopBack] ones, but it has the exact same functionality.
 
 ````js
-declare var module: { exports: MyModel };
+import { ModelRegister } from '@mean-expert/model-register/index';
 /**
- * @module MyModel
+ * @module Todo
  * @description
- * TODO: Write a useful MyModel Model description
+ *  Write a useful Todo Model description
  **/
-class MyModel {
-
-  constructor(Model: any) {
-    // Register your hooks within the constructor
-    // https://docs.strongloop.com/display/public/LB/Operation+hooks
-    Model.observe('before save', MyModel.beforeSave);
-    Model.observe('after save', MyModel.afterSave);
-    Model.observe('access', MyModel.access);
-    Model.observe('loaded', MyModel.loaded);
+class Todo {
+  // shared class reference
+  private static model: any;
+  // register hooks here
+  private static hooks: any = {
+    beforeSave: { name: 'before save', type: 'operation' }
+  };
+  // register remote methods here
+  private static remotes: any = {
+    myRemote: {
+      accepts : { arg: 'id', type: 'string', required: true },
+      returns : { arg: 'result', type: 'object' },
+      http    : { path: '/:id/my-remote', verb: 'get' }
+    }
+  };
+  /**
+   * @method constructor
+   * @description
+   * Register model hooks and methods.
+   */
+  constructor(reference: any) {
+    new ModelRegister(Todo, reference);
   }
-
-  static beforeSave(ctx, next): void {
+  // Example Operation Hook
+  static beforeSave(ctx: any, next: Function): void {
     console.log('Todo: Before Save');
     next();
   }
-
-  static afterSave(ctx, next): void {
-    console.log('Todo: After Save');
-    next();
-  }
-
-  static access(ctx, next): void {
-    console.log('Todo: Access');
-    next();
-  }
-
-  static loaded(ctx, next): void {
-    console.log('Todo: Loaded');
-    next();
+  // Example Remote Method
+  static myRemote(id: string, next: Function): void {
+    next(null, `My Remote Example: ${id}`);
   }
 }
+// End of Todo Model
+declare var module: { exports: any };
+module.exports = Todo;
 
-module.exports = MyModel;
 
 ````
 
