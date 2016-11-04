@@ -63,8 +63,7 @@ export class Todo {
    * @description
    * Register model hooks and methods.
    */
-  constructor(reference: any) {
-  }
+  constructor() {}
   // Example Operation Hook
   static beforeSave(ctx: any, next: Function): void {
     console.log('Todo: Before Save');
@@ -75,6 +74,7 @@ export class Todo {
     next(null, `My Remote Example: ${id}`);
   }
 }
+
 ````
 
 [NodeJS]: http://nodejs.org
