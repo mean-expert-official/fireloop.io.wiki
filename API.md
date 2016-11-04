@@ -8,7 +8,7 @@
 - [How to Create Data](#how-to-create-data)
 - [How to Remove Data](#how-to-remove-data)
 - [Available Events](#available-events)
-- [Read Data Using 'changes' Event](#read-data-using-changes-event)
+- [Read Data Using 'change' Event](#read-data-using-change-event)
 - [Read Data Using 'value' Event](#read-data-using-value-event)
 - [Listen 'child_added' Event](#listen-child_added-event)
 - [Listen 'child_changed' Event](#listen-child_changed-event)
@@ -108,7 +108,7 @@ export class AppComponent {
 | child_removed   | This event will fire once for each removed items It will return a reference of the removed element  |
 
 
-##Read Data Using 'changes' Event
+##Read Data Using 'change' Event
 This is the recommended read event for real-time lists because it will be in sync any time there is a reference modification; this means that at any addition, removal or modification of any child within the reference will trigger a client synchronization.
 
 ````js
@@ -124,7 +124,7 @@ export class AppComponent {
 
   constructor(private realTime: RealTime) {
     this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
-    this.RoomReference.on('changes').subscribe((rooms: Array<Room>) => console.log(rooms));
+    this.RoomReference.on('change').subscribe((rooms: Array<Room>) => console.log(rooms));
   }
 }
 ````
