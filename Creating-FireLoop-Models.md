@@ -42,7 +42,7 @@ import { Model } from '@mean-expert/model/index';
 /**
  * @module Todo
  * @description
- *  Write a useful Todo Model description
+ * Write a useful Todo Model description
  **/
 @Model({
   hooks: {
@@ -57,13 +57,13 @@ import { Model } from '@mean-expert/model/index';
   }
 })
 
-export class Todo {
+class Todo {
   /**
    * @method constructor
    * @description
    * Register model hooks and methods.
    */
-  constructor() {}
+  constructor(app: any) {}
   // Example Operation Hook
   static beforeSave(ctx: any, next: Function): void {
     console.log('Todo: Before Save');
@@ -74,6 +74,8 @@ export class Todo {
     next(null, `My Remote Example: ${id}`);
   }
 }
+
+module.exports = Todo;
 
 ````
 
