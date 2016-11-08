@@ -38,7 +38,7 @@ If you have experience with [LoopBack] you will see it is the same creational fl
 Now that your Models are in  [TypeScript] you will see these are different in structure to the [LoopBack] ones, but it has the exact same functionality.
 
 ````js
-import { Model } from '@mean-expert/model/index';
+import { Model } from '@mean-expert/model';
 /**
  * @module Todo
  * @description
