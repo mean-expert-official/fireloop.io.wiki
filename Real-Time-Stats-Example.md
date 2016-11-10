@@ -144,7 +144,7 @@ Generating: ./common/models/todo.ts
 
 If you have been using [LoopBack], you will notice that under the hood I'm using the loopback generator for this operation, but at the end; The [FireLoop] CLI Tool takes control and it will create a modified version of a [LoopBack] Model. If you open the `./common/models/todo.ts` file, you will find the new [TypeScript] structure for our Back End Models.
 
-````json
+````js
 import { Model } from '@mean-expert/model';
 /**
  * @module Todo
@@ -530,8 +530,7 @@ $ fireloop serve
 
 And *Voilà*... Just open 2 browser in [http://127.0.0.1:4200](http://127.0.0.1:4200) so you can verify both are updated in real-time.
 
-![Testing Chart](https://storage.googleapis.com/mean-expert-images/fireloop-stats.gif)
-
+[FireLoop Stats Gif Example](https://storage.googleapis.com/mean-expert-images/fireloop-stats.gif)
 
 ## What is next?
 
