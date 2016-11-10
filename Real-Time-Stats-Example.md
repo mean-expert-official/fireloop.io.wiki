@@ -532,13 +532,7 @@ And *Voilà*... Just open 2 browser in [http://127.0.0.1:4200](http://127.0.0.1:
 
 [FireLoop Stats Gif Example](https://storage.googleapis.com/mean-expert-images/fireloop-stats.gif)
 
-## What is next?
 
-I know I have been deferring a lot, but [Angular Universal] integration is top priority, I will be working on integrating it and when done I will add a blog post about it. In the mean while I may be publishing a post dedicated to Authentication.
-
-If you like this series and want be aware of next releases and new packages, follow me on Twitter [@johncasarrubias](https://twitter.com/johncasarrubias) and if you feel it leave a comment here.
-
-Thanks for reading.
 
 [NodeJS]: http://nodejs.org
 [NPM]: http://npmjs.org
