@@ -1,49 +1,5 @@
 ![Real-Time Statistics](https://storage.googleapis.com/mean-expert-images/realtime-stats.jpg)
 
-Previously on [Building Real-Time Applications With Angular 2, LoopBack and FireLoop.io](/2016/10/10/angular-2-real-time-applications/) I explained the very first steps to integrate [Angular 2](htttp://angular.io) with StrongLoop's [LoopBack](https://loopback.io/) and The MEAN Expert's [FireLoop](http://fireloop.io) Frameworks by creating a simple Todo Application.
- 
-So... If you have been reading my articles, you should already know that I'm often too enthusiastic... But today I'm more than excited because November is a special month; this month we celebrate 1 year of the [MEAN Expert's Blog ](http://mean.expert). [Hooray!!!]
-
-It has been an amazing year; thousands of readers, many great contacts, a ton of learning and the best is knowing that many of you are already being empowered by using the most modern technologies for web and mobile development out there.
-
-Within this celebration is a great moment to introduce you the new [FireLoop CLI Tool](https://www.npmjs.com/package/@mean-expert/fireloop). [Public Cheering in Background!!!]
-
-*Hey wait, but... What is FireLoop?*
-
-<!-- more -->
-
-## Presenting The FireLoop CLI Tool
-
-[FireLoop] is a Real-Time [NodeJS] FullStack Platform that integrates *-what in my opinion-* are some of the best FrameWorks out there [LoopBack], [Angular 2] and [NativeScript]. *Actually... Any Angular 2 App can take advantage of [FireLoop], like Ionic or Angular Iot*.
-
-I like these frameworks so much; that I took the time to build modules and write articles about it, just to share with you, the way I do it.
-
-Eventually, this grew so much that the configurations started to be overcomplicated ([example](/2016/10/10/angular-2-real-time-applications/)), specially for people that is attracted by the final result but having zero knowledge in [Angular 2] or [LoopBack].
-
-[FireLoop] is the solution to that problem; With [FireLoop] you will be able to easily setup a Full Stack Workspace designed for either simple or complex but always modern projects using the MEAN Stack.
-
-#### What is not FireLoop
-[FireLoop] is not a replacement for [Angular 2] nor [LoopBack], what it does is that beautifully integrates these and provides you with exclusive modules that allow you to speed up the development like never before.
-
-
-When setting up a [FireLoop] Project, it will install an extended version of [LoopBack]; It has all the features from [LoopBack] plus [TypeScript] Models and [MEAN Expert]'s Modules.
-
-
-#### What is included 
-
-- [FireLoop] CLI Tool
-- [LoopBack] Integration
-- [LoopBack SDK Builder]
-- [LoopBack Component Real-Time]
-- [LoopBack Stats Mixin](https://github.com/mean-expert-official/loopback-stats-mixin)
-- [FireLoop TypeScript Models](https://github.com/mean-expert-official/fireloop.io/wiki/Creating-FireLoop-Models#model-structure)
-- [Angular 2] Integration
-- [Angular Universal](http://universal.angular.io) (Todo)
-- [NativeScript] (Todo)
-- [Ionic 2] (Todo)
-
-As you can see, when building your projects with [FireLoop] you will get access to the most modern frameworks, features and tools out there; But avoiding any complex integration or manual configuration.
-
 ## Project Description
 
 To demonstrate what can be achieved with [FireLoop], I have decided to create an application that will render statistical charts with real-time data coming from a [FireLoop] project. This will be kind of a regular Todo Application, but this time we will set a due date for our todos, this way we can render some statistical information about it and play better with it.
