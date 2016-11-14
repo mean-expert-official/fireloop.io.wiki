@@ -8,7 +8,11 @@
 
 *By the way, it's cool and open source!!!*
 
-[Public Cheering in the Background]
+##Installation
+
+````sh
+$ npm install -g @mean-expert/fireloop
+````
 
 ##FireLoop Features
 
