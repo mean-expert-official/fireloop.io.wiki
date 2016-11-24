@@ -101,7 +101,7 @@ export class AppComponent {
 
 | Event | Description |
 |-------|-------------|
-| changes | This event will return an array of persisted elements and will keep firing on any change for the current Model Reference        |
+| change | This event will return an array of persisted elements and will keep firing on any change for the current Model Reference        |
 | value | This event will return an array of persisted elements and will keep firing when new values are added in the current Model Reference        |
 |  child_added     |  This event will fire once for each persisted items and will keep firing when new values are added in the current Model Reference, returning only the newly created child element           |
 | child_changed   | This event will fire once for each changed item. It will return a reference of the updated element  |
