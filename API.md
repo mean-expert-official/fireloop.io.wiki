@@ -5,6 +5,7 @@
 ##FireLoop API Documentation Index
 
 - [Importing RealTime Service](#importing-realtime-service)
+- [Waiting for Connection](#waiting-for-connection)
 - [How to Create Data](#how-to-create-data)
 - [How to Remove Data](#how-to-remove-data)
 - [Available Events](#available-events)
@@ -30,6 +31,28 @@ export class AppComponent {
 }
 ````
 
+##Waiting for Connection
+When using any real-time feature, you first need to make sure your client application is connected with the server through web sockets.
+
+The following example illustrates how to wait for a connection to be stablished by using the `onReady` method.
+
+````js
+import { Component } from '@angular/core';
+import { RealTime } from './shared/sdk/services';
+
+@Component(...)
+
+export class AppComponent {
+  constructor(private realTime: RealTime) {
+    this.realTime
+        .onReady()
+        .subscribe(() => {
+            // Register FireLoop References in here....
+        });
+  }
+}
+````
+
 ##How to Create Data
 The following example will crate a new room instance through the new [FireLoop] API using WebSockets instead of the Standard [LoopBack] HTTP REST API protocol.
 ````js
@@ -43,9 +66,15 @@ export class AppComponent {
 
   private room: Room = new Room({ name: 'Hello FireLoop Room' });
   private RoomReference: FireLoopRef<Room>;
-
+  
   constructor(private realTime: RealTime) {
-    this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+        );
+  }
+  create(): void {
     this.RoomReference.create(this.room).subscribe((instance: Room) => console.log(instance));
   }
 }
@@ -65,7 +94,14 @@ export class AppComponent {
   private RoomReference: FireLoopRef<Room>;
 
   constructor(private realTime: RealTime) {
-    this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+        );
+  }
+  
+  upsert(): void {
     this.RoomReference.upsert(this.room).subscribe((instance: Room) => console.log(instance));
   }
 }
@@ -88,11 +124,15 @@ export class AppComponent {
   private RoomReference: FireLoopRef<Room>;
 
   constructor(private realTime: RealTime) {
-    this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
-    this.RoomReference.upsert(this.room).subscribe((instance: Room) => {
-       // Immediately remove Room after created
-       this.RoomReference.remove(instance).subscribe((deleted: Room) => console.log(deleted));
-    });
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+        );
+  }
+  
+  remove(room: Room): void {
+    this.RoomReference.remove(room).subscribe((removed: Room) => {});
   }
 }
 ````
@@ -123,8 +163,12 @@ export class AppComponent {
   private RoomReference: FireLoopRef<Room>;
 
   constructor(private realTime: RealTime) {
-    this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
-    this.RoomReference.on('change').subscribe((rooms: Array<Room>) => console.log(rooms));
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+            this.RoomReference.on('change').subscribe((rooms: Array<Room>) => console.log(rooms));
+        );
   }
 }
 ````
@@ -144,8 +188,12 @@ export class AppComponent {
   private RoomReference: FireLoopRef<Room>;
 
   constructor(private realTime: RealTime) {
-    this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
-    this.RoomReference.on('value').subscribe((rooms: Array<Room>) => console.log(rooms));
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+            this.RoomReference.on('value').subscribe((rooms: Array<Room>) => console.log(rooms));
+        );
   }
 }
 ````
@@ -167,8 +215,12 @@ export class AppComponent {
   private RoomReference: FireLoopRef<Room>;
 
   constructor(private realTime: RealTime) {
-    this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
-    this.RoomReference.on('child_added').subscribe((room: Room) => console.log(room));
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+            this.RoomReference.on('child_added').subscribe((room: Room) => console.log(room));
+        );
   }
 }
 ````
@@ -186,8 +238,12 @@ export class AppComponent {
   private RoomReference: FireLoopRef<Room>;
 
   constructor(private realTime: RealTime) {
-    RoomReference = this.realTime.FireLoop.ref<Room>(Room);
-    RoomReference.on('child_changed').subscribe((room: Room) => console.log(room));
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+            this.RoomReference.on('child_changed').subscribe((room: Room) => console.log(room));
+        );
   }
 }
 ````
@@ -206,8 +262,12 @@ export class AppComponent {
   private RoomReference: FireLoopRef<Room>;
 
   constructor(private realTime: RealTime) {
-    this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
-    this.RoomReference.on('child_removed').subscribe((room: Room) => console.log(room));
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+            this.RoomReference.on('child_removed').subscribe((room: Room) => console.log(room));
+        );
   }
 }
 ````
@@ -227,14 +287,16 @@ export class AppComponent {
   private RoomReference: FireLoopRef<Room>;
 
   constructor(private realTime: RealTime) {
-    this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
-    this.RoomReference.on('value', {
-      limit: 10,
-      order: 'id DESC',
-      include: 'members'
-    }).subscribe((room: Array<Room>) => console.log(room));
-    // console.log will be an array of 10 or less rooms and will include
-    // a members array for each room ordered by Id descendent
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+            this.RoomReference.on('change',{
+              limit: 10,
+              order: 'id DESC',
+              include: 'members'
+            }).subscribe((rooms: Room[]) => console.log(rooms));
+        );
   }
 }
 ````
@@ -258,16 +320,19 @@ export class AppComponent {
   private message: Room = new Message({ text: 'Test Message' });
 
   constructor(private realTime: RealTime) {
-    this.RoomReference = this.realTime.FireLoop.ref<Room>(Room);
-    this.RoomReference.upsert(this.room).subscribe((instance: Room) => {
-
-     // Create a Child Reference
-     this.MessageReference = RoomReference.make(instance).child<Message>('messages');
-     this.MessageReference.on('value').subscribe(
-        (messages: Array<Message>) => this.logger.info(messages)
-      );
-      MessageReference.upsert(this.message).subscribe((res: Message) => console.log(res.text));
-    }))
+    this.realTime
+        .onReady()
+        .subscribe(() =>
+            this.RoomReference = this.realTime.FireLoop.ref<Room>(Room)
+            this.RoomReference.upsert(this.room).subscribe((instance: Room) => {
+             // Create a Child Reference
+             this.MessageReference = RoomReference.make(instance).child<Message>('messages');
+             this.MessageReference.on('value').subscribe(
+                (messages: Array<Message>) => this.logger.info(messages)
+              );
+              MessageReference.upsert(this.message).subscribe((res: Message) => console.log(res.text));
+            }))
+        );
   }
 }
 ````
