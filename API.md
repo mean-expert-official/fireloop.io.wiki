@@ -36,7 +36,7 @@ export class AppComponent {
 ##Waiting for Connection
 When using any real-time feature, you first need to make sure your client application is connected with the server through web sockets.
 
-The following example illustrates how to wait for a connection to be stablished by using the `onReady` method.
+The following example illustrates how to wait for a connection to be established by using the `onReady` method.
 
 ````js
 import { Component } from '@angular/core';
