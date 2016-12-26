@@ -18,6 +18,8 @@
 - [Working With Child References](#working-with-child-references)
 
 ##Importing RealTime Service
+The [LoopBack SDK Builder] will generate and provide an [Angular 2] service that can be injected within our constructor as follows:
+
 ````js
 import { Component } from '@angular/core';
 import { RealTime } from './shared/sdk/services';
