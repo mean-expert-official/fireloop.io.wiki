@@ -1,6 +1,6 @@
 ![FireLoop.io](https://storage.googleapis.com/mean-expert-images/fireloop-logo.png)
 
-##Presenting FireLoop
+## Presenting FireLoop
 
 [FireLoop] is a [NodeJS] Real-Time Platform that allows you to build modern and complex applications by seamlessly integrating the amazing technologies from the MEAN Stack; Like the IBM's [LoopBack], Google's [Angular 2], Telerik's [NativeScript 2] and [Ionic 2] Frameworks.
 
@@ -8,13 +8,13 @@
 
 *By the way, it's cool and open source!!!*
 
-##Installation
+## Installation
 
 ````sh
 $ npm install -g @mean-expert/fireloop
 ````
 
-##FireLoop Features
+## FireLoop Features
 
 - Nice and easy setup.
 - 1 command line tool for all (Server, Web Clients, Mobile Clients, SDK Builder).
