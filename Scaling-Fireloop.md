@@ -2,7 +2,7 @@
 
 ## Scaling FireLoop
 
-Building apps with [FireLoop] is nice and easy, but that would be worthless if the platform would't scale into multiple server or even process instances.
+Building apps with [FireLoop] is nice and easy, but that would be worthless if the platform wouldn't scale into multiple server or even process instances.
 
 The following documentation will explain how to enable [FireLoop] to work under clustered environments.
 
