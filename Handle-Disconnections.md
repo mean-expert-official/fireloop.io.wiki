@@ -10,22 +10,28 @@ Sometimes when a user is disconnected from the server, some business rules requi
 import { BootScript } from '@mean-expert/boot-script';
 
 interface Account {
+    id: string,
     connected: boolean;
-    save: Function;
+    updateAttributes: Function;
 }
+
+interface Socket { token: { userId: string } }
 
 @BootScript()
 class OnDisconnect {
 
-    constructor(protected app: any) {
-        app.on('socket-disconnect', this.handler);
+    constructor(public app: any) {
+        app.on('socket-disconnect', (socket: Socket) => this.handler(socket));
     }
 
-    handler(socket: { token: { userId: string } }): void {
-        this.app.models.Account.findById(socket.token.userId, (err: Error, account: Account) => {
-            account.connected = false;
-            account.save();
-        })
+    handler(socket: Socket): void {
+        if (socket.token && socket.token.userId) {
+            let userId: string = `${ socket.token.userId }`
+            this.app.models.Account.findById(userId, (err: Error, account: Account) => {
+                console.log('A user has been disconnected:', account.id);
+                account.updateAttributes({ connected: false  });
+            });
+        }
     }
 }
 
