@@ -4,6 +4,8 @@
 
 Sometimes when a user is disconnected from the server, some business rules required to be applied. For example if your program is a chat application, you might want to show to others when a user disconnects.
 
+`NOTE: Functionality available on loopback-component-realtime@1.0.0-rc.6`
+
 ````js
 import { BootScript } from '@mean-expert/boot-script';
 
