@@ -18,7 +18,7 @@ interface Account {
 class OnDisconnect {
 
     constructor(protected app: any) {
-        app.on('socket-disconnect', (socket: any) => this.handler);
+        app.on('socket-disconnect', this.handler);
     }
 
     handler(socket: { token: { userId: string } }): void {
