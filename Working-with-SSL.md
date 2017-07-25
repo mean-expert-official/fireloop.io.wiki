@@ -1,3 +1,5 @@
+![FireLoop.io](https://storage.googleapis.com/mean-expert-images/fireloop-logo.png)
+
 ## Working with SSL Secure Connections
 
 If you have reached this point, it is really possible that you are about to publish to production environment, therefore a secure connection is -in most of the cases- required before going live.
