@@ -44,7 +44,7 @@ server {
 }
 ````
 ### Apache Virtual Host
-Special thanks go to [@dmastag](https://github.com/dmastag) for sharing the Apache configuration
+Special thanks go to [@dmastag](https://github.com/dmastag) for sharing the Apache configuration.
 
 ````sh
 <VirtualHost *:443>
